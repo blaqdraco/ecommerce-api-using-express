@@ -60,3 +60,21 @@ UPDATE users SET role = 'admin' WHERE email = 'admin@example.com';
 
 - DB file lives at `./data/ecommerce.db` by default. Change with `DB_PATH`.
 - This project is intentionally simple for learning and quick prototyping.
+
+## Frontend (Next.js 14)
+
+A simple Next.js app is included under `frontend/` to consume the API.
+
+Run it locally:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:3000
+
+Notes:
+- The frontend proxies `/api/*` to the backend at `http://localhost:4000/api/*` during development (config in `frontend/next.config.js`).
+- Configure `API_BASE_URL` in `frontend/.env.local` if your backend runs on a different host/port.
